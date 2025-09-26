@@ -1,0 +1,38 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# Video outputs and temporary files
+*.mp4
+*.png
+
+# Model weights
+*.pt
+
+# Database files
+*.db
+
+# Other resources
+Resources/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
